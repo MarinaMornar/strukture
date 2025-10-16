@@ -1,0 +1,2 @@
+# strukture25
+# strukture
